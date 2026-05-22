@@ -1,0 +1,12 @@
+font-family = JetBrainsMono Nerd Font
+font-size = 8
+
+theme = Catppuccin Macchiato
+
+window-padding-x = 1
+window-padding-y = 1
+
+background-opacity = 0.85
+
+cursor-style = bar
+shell-integration = zsh
