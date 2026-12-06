@@ -5,6 +5,8 @@ theme = Catppuccin Macchiato
 
 window-padding-x = 1
 window-padding-y = 1
+window-width = 105
+window-height = 30
 
 background-opacity = 0.85
 
